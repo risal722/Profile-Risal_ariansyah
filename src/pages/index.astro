@@ -1,17 +1,16 @@
 ---
-
+import Layout from '../layouts/Layout.astro'; 
+import Navbar from '../components/Navbar.astro'; 
+import Hero from '../sections/Hero.astro'; 
+import Skills from '../sections/Skills.astro';
+import Projects from '../sections/Projects.astro';
+import Contac from '../sections/Contac.astro';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout title="Risal Ariansyah | Personal Portfolio">
+  <Navbar />
+  <Hero />
+  <Skills />
+  <Projects />
+  <Contac />
+</Layout>

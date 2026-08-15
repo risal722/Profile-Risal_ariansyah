@@ -1,0 +1,32 @@
+---
+const skills = [
+  { name: 'Laravel', color: 'bg-red-500/10 text-red-400 border-red-500/20' },
+  { name: 'PHP', color: 'bg-indigo-500/10 text-indigo-400 border-indigo-500/20' },
+  { name: 'JavaScript', color: 'bg-yellow-500/10 text-yellow-400 border-yellow-500/20' },
+  { name: 'Vue.js', color: 'bg-emerald-500/10 text-emerald-400 border-emerald-500/20' },
+  { name: 'MySQL', color: 'bg-blue-500/10 text-blue-400 border-blue-500/20' },
+];
+---
+
+<section id="skills" class="py-24 px-4 relative overflow-hidden">
+  <div class="container mx-auto max-w-4xl">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-5xl font-bold text-white mb-4 tracking-tight">Keahlian Teknis</h2>
+      <div class="h-1 w-20 bg-blue-600 mx-auto rounded-full"></div>
+      <p class="text-slate-400 mt-6 max-w-lg mx-auto">Kombinasi teknologi yang saya gunakan untuk membangun aplikasi web yang skalabel dan berkinerja tinggi.</p>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+      {
+        skills.map((skill) => (
+          <div class={`group p-6 rounded-2xl border ${skill.color} transition-all duration-300 hover:scale-105 hover:shadow-lg flex flex-col items-center justify-center text-center gap-3 bg-opacity-50 backdrop-blur-sm`}>
+            <div class="font-bold text-lg">{skill.name}</div>
+          </div>
+        ))
+      }
+    </div>
+
+    <!-- Background Subtle Text -->
+    <div class="absolute -bottom-10 -right-10 text-[10rem] font-black text-white/[0.02] select-none uppercase -z-10">Skills</div>
+  </div>
+</section>

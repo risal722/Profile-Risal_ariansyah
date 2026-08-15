@@ -1,0 +1,111 @@
+---
+import { Mail, MapPin, Phone, Linkedin, Github } from 'lucide-astro';
+---
+
+<section id="contact" class="py-24 px-4 bg-slate-900/10">
+  <div class="container mx-auto max-w-6xl">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+      
+      <!-- Left: Contact Info -->
+      <div class="space-y-8">
+        <div>
+          <h2 class="text-4xl md:text-5xl font-bold text-white mb-6 tracking-tight">Mari Berkolaborasi</h2>
+          <p class="text-slate-400 text-lg leading-relaxed">
+            Apakah Anda memiliki ide project yang menarik atau sekadar ingin berdiskusi tentang teknologi? Saya selalu terbuka untuk kesempatan baru.
+          </p>
+        </div>
+
+        <div class="space-y-6">
+          <div class="flex items-center gap-4 group">
+            <div class="w-12 h-12 rounded-2xl bg-blue-500/10 flex items-center justify-center text-blue-400 group-hover:bg-blue-500 group-hover:text-white transition-all duration-300">
+              <Mail size={24} />
+            </div>
+            <div>
+              <p class="text-sm text-slate-500 font-medium uppercase tracking-wider">Email Me</p>
+              <a href="mailto:anonim@gmail.com" class="text-white font-semibold hover:text-blue-400 transition-colors">anonim@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-4 group">
+            <div class="w-12 h-12 rounded-2xl bg-cyan-500/10 flex items-center justify-center text-cyan-400 group-hover:bg-cyan-500 group-hover:text-white transition-all duration-300">
+              <MapPin size={24} />
+            </div>
+            <div>
+              <p class="text-sm text-slate-500 font-medium uppercase tracking-wider">Location</p>
+              <p class="text-white font-semibold">Barombong, Indonesia</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-4 group">
+            <div class="w-12 h-12 rounded-2xl bg-purple-500/10 flex items-center justify-center text-purple-400 group-hover:bg-purple-500 group-hover:text-white transition-all duration-300">
+              <Phone size={24} />
+            </div>
+            <div>
+              <p class="text-sm text-slate-500 font-medium uppercase tracking-wider">Call Me</p>
+              <p class="text-white font-semibold">+62 812 3456 7890</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-8 border-t border-white/10">
+          <p class="text-slate-400 mb-4 font-medium italic">Ikuti perjalanan saya di:</p>
+          <div class="flex gap-4">
+            <a href="#" class="p-3 bg-white/5 rounded-xl text-slate-400 hover:bg-blue-600 hover:text-white transition-all duration-300">
+              <Linkedin size={20} />
+            </a>
+            <a href="https://github.com/risal722" target="_blank" class="p-3 bg-white/5 rounded-xl text-slate-400 hover:bg-slate-800 hover:text-white transition-all duration-300">
+              <Github size={20} />
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Contact Form -->
+      <div class="bg-slate-900/40 p-8 md:p-10 rounded-[2.5rem] border border-white/5 shadow-2xl backdrop-blur-xl">
+        <form class="space-y-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="space-y-2">
+              <label class="text-sm font-semibold text-slate-300 ml-1">Nama Lengkap</label>
+              <input 
+                type="text" 
+                placeholder="Arian Tech"
+                class="w-full px-5 py-4 bg-white/5 border border-white/10 rounded-2xl text-white placeholder:text-slate-600 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-all"
+              />
+            </div>
+            <div class="space-y-2">
+              <label class="text-sm font-semibold text-slate-300 ml-1">Email</label>
+              <input 
+                type="email" 
+                placeholder="Arian@gmail.com"
+                class="w-full px-5 py-4 bg-white/5 border border-white/10 rounded-2xl text-white placeholder:text-slate-600 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-all"
+              />
+            </div>
+          </div>
+          
+          <div class="space-y-2">
+            <label class="text-sm font-semibold text-slate-300 ml-1">Subjek</label>
+            <input 
+              type="text" 
+              placeholder="Penawaran Kerja Sama"
+              class="w-full px-5 py-4 bg-white/5 border border-white/10 rounded-2xl text-white placeholder:text-slate-600 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-all"
+            />
+          </div>
+
+          <div class="space-y-2">
+            <label class="text-sm font-semibold text-slate-300 ml-1">Pesan</label>
+            <textarea 
+              rows="4" 
+              placeholder="Halo Risal, saya tertarik untuk..."
+              class="w-full px-5 py-4 bg-white/5 border border-white/10 rounded-2xl text-white placeholder:text-slate-600 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-all resize-none"
+            ></textarea>
+          </div>
+
+          <button class="w-full py-5 bg-gradient-to-r from-blue-600 to-cyan-500 text-white font-bold rounded-2xl shadow-xl shadow-blue-600/20 hover:scale-[1.02] active:scale-95 transition-all duration-300 mt-4">
+            Kirim Pesan Sekarang
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
